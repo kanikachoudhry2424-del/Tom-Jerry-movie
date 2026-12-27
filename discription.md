@@ -1,3 +1,4 @@
+
 # Tom and Jerry - Cartoon Characters and Movie Description
 Directed by	Tim Story
 Written by	Kevin Costello
@@ -48,6 +49,24 @@ Tom and Jerry have become enemies after years of chasing each other. When Jerry 
 
 Tom and Jerry continue their chaotic rivalry while Kayla struggles to organize the wedding. As the hotel is threatened by danger and dishonesty, Tom and Jerry realize that they must cooperate. The movie ends with teamwork, friendship, and a return to their usual playful chase.
 
+## Detailed Story (Spoilers)
+
+Tom arrives in New York hoping to make a name for himself as a musician, while Jerry looks for a safe and comfortable place to live. Their paths cross at the Royal Gate Hotel, where Jerry settles in just as the hotel is preparing for the high-profile wedding of Ben and Preeta. The hotel staff worry that a mouse could disrupt the celebration.
+
+Kayla Forester is looking for a chance to prove herself. She manages to get a job helping with the wedding, even though she does not have the experience she claims to have. Terence Mendoza, the hotel's event manager, is wary of her and wants the event to go perfectly. To deal with Jerry, the hotel brings in Tom, who is eager to show that he can catch a mouse.
+
+Tom's attempts to capture Jerry quickly turn into a series of chases through the hotel. Their rivalry damages rooms and equipment, interrupts preparations, and creates problems for Kayla as she tries to keep the wedding on schedule. Tom and Jerry each use clever tricks to get the upper hand, but neither can control the chaos for long. The tension also affects Ben and Preeta, whose wedding plans become increasingly complicated.
+
+As the pressure rises, Kayla's lack of experience and the consequences of her dishonesty catch up with her. She has to decide whether to protect herself or take responsibility for what has gone wrong. Tom and Jerry, meanwhile, begin to see that continuing their fight is making matters worse for everyone. They put their rivalry aside long enough to help Kayla and prevent the wedding from being completely ruined.
+
+The characters work together to get the celebration back on track. The wedding's troubles are resolved, Kayla learns to be more honest and dependable, and Tom and Jerry return to their familiar competitive relationship. Their cooperation does not end their rivalry, but it shows that they can help one another when it matters.
+
+## Ending and Final Message
+
+The ending is playful rather than a permanent reconciliation: Tom and Jerry cooperate to help save the wedding, then fall back into their usual chase. The film's closing idea, in paraphrase, is that even longtime rivals can work together when others need help; friendship and cooperation matter more than winning every contest.
+
+This is a summary of the ending's meaning, not the movie's exact final line of dialogue.
+
 ## Main Roles in the 2021 Movie
 
 ### Tom
@@ -96,3 +115,4 @@ Spike is a tough dog who appears in the film and interacts with Tom and Jerry.
 ## Conclusion
 
 Tom and Jerry is a classic cartoon duo known for exciting chases, comedy, and creative action. Their constant competition, together with their unexpected teamwork, makes the cartoon and movie entertaining for children and families.
+
